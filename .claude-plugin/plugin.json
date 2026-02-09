@@ -1,0 +1,8 @@
+{
+  "name": "document-automation",
+  "version": "1.0.0",
+  "description": "Automate document creation workflows — generate reports, proposals, meeting notes, spreadsheets, and presentations from raw inputs, templates, and data. Integrates with Google Drive, Notion, Slack, and Microsoft 365.",
+  "author": {
+    "name": "Animay Tiwari"
+  }
+}
